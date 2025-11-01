@@ -1,7 +1,5 @@
 #include "ClapTrap.hpp"
 
-
-
 ClapTrap::ClapTrap()
 {
     std::cout << " default constructor dalled." << std::endl;

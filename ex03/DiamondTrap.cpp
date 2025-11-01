@@ -5,13 +5,12 @@ DiamondTrap::DiamondTrap()
     std::cout << " default constructor dalled." << std::endl;
 }
 
-DiamondTrap::DiamondTrap(std::string _name)
+DiamondTrap::DiamondTrap(std::string _name) : ClapTrap(_name + "_clap_name")
 {
-    this->name = _name + "_clap_name";
+    this->name = _name;
     this->hitPoints = FragTrap::hitPoints;
-    this->energyPoints = DcavTrap::energyPoints;
+    this->energyPoints = ScavTrap::energyPoints;
     this->attackDamage = FragTrap::attackDamage;
-    this->attack(_name);= ScavTrap::attack(_name);
     std::cout << "DiamondTrap " << name << " constructed." << std::endl;
 }
 
@@ -34,10 +33,17 @@ DiamondTrap& DiamondTrap::operator=(const DiamondTrap& other)
     return *this;
 }
 
-void whoAmI() {
+void DiamondTrap::whoAmI() {
+
     std::cout << "DiamondTrap name: " << name << ", ClapTrap name: " << ClapTrap::name << std::endl;
 }
+
 DiamondTrap::~DiamondTrap()
 {
     std::cout << "DiamondTrap " << name << " destructed." << std::endl;
+}
+
+void DiamondTrap::attack(const std::string& target)
+{
+    ScavTrap::attack(target);
 }

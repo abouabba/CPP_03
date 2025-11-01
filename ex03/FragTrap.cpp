@@ -5,9 +5,8 @@ FragTrap::FragTrap()
     std::cout << " default constructor dalled." << std::endl;
 }
 
-FragTrap::FragTrap(std::string _name)
+FragTrap::FragTrap(std::string _name) : ClapTrap(_name)
 {
-    this->name = _name;
     this->hitPoints = 100;
     this->energyPoints = 100;
     this->attackDamage = 30;
