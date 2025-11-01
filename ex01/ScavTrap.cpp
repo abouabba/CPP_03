@@ -2,7 +2,7 @@
 
 ScavTrap::ScavTrap()
 {
-    std::cout << " default constructor dalled." << std::endl;
+    std::cout << " default constructor dalled.." << std::endl;
 }
 
 ScavTrap::ScavTrap(std::string _name)
@@ -44,13 +44,11 @@ void ScavTrap::attack(const std::string &target)
     std::cout   << "ScavTrap " << name << " launches an attack on "
                 << target << " for " << attackDamage << " damage!"
                 << std::endl;
-
-
 }
 
 void ScavTrap::guardGate() {
 
-    std::cout   << " ScavTrap is now in Gatekeeper mode"
+    std::cout   << "ScavTrap is now in Gatekeeper mode"
                 << std::endl;
 }
 

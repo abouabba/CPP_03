@@ -1,8 +1,8 @@
-#include "ClapTrap.hpp"
+#include "ScavTrap.hpp"
 
 int main()
 {
-    ClapTrap abde("Abde");
+    ScavTrap abde("Abde");
     ClapTrap samad("Samad");
 
     // Basic attack
@@ -24,9 +24,11 @@ int main()
 
     // Try attacking when dead
     samad.attack("Abde");
-
+    abde.attack("samad");
+    
     // Try repairing when dead
     samad.beRepaired(5);
     abde.takeDamage(100);
+    abde.guardGate();
     return 0;
 }

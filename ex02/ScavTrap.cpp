@@ -50,7 +50,7 @@ void ScavTrap::attack(const std::string &target)
 
 void ScavTrap::guardGate() {
 
-    std::cout   << " ScavTrap is now in Gatekeeper mode"
+    std::cout   << "ScavTrap is now in Gatekeeper mode"
                 << std::endl;
 }
 
