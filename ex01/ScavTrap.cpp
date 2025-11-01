@@ -33,6 +33,27 @@ ScavTrap& ScavTrap::operator=(const ScavTrap& other)
     return *this;
 }
 
+void ScavTrap::attack(const std::string &target)
+{
+    if (hitPoints <= 0 || energyPoints <= 0)
+    {
+        std::cout << "ScavTrap " << name << " can't attack!" << std::endl;
+        return;
+    }
+    energyPoints--;
+    std::cout   << "ScavTrap " << name << " launches an attack on "
+                << target << " for " << attackDamage << " damage!"
+                << std::endl;
+
+
+}
+
+void ScavTrap::guardGate() {
+
+    std::cout   << " ScavTrap is now in Gatekeeper mode"
+                << std::endl;
+}
+
 ScavTrap::~ScavTrap()
 {
     std::cout << "ScavTrap " << name << " destructed." << std::endl;

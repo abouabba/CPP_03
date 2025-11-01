@@ -2,7 +2,7 @@ CC = c++
 CFLAGS = -Wall -Wextra -Werror -std=c++98
 NAME = ScavTrap
 SRCS = ClapTrap.cpp main.cpp ScavTrap.cpp
-HEADRS = ClapTrap.hpp
+HEADRS = ClapTrap.hpp ScavTrap.hpp
 OBGS = ${SRCS:.cpp=.o}
 
 all: ${NAME}

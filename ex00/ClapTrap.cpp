@@ -1,5 +1,10 @@
 #include "ClapTrap.hpp"
 
+ClapTrap::ClapTrap()
+{
+    std::cout << " default constructor dalled." << std::endl;
+}
+
 ClapTrap::ClapTrap(std::string name)
     : name(name), hitPoints(10), energyPoints(10), attackDamage(0)
 {
