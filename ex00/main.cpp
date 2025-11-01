@@ -1,17 +1,32 @@
-# include "ClapTrap.hpp"
+#include "ClapTrap.hpp"
 
 int main()
 {
-    ClapTrap ct1;
-    ClapTrap ct2 = ct1;
+    ClapTrap abde("Abde");
+    ClapTrap samad("Samad");
 
-    ct1.attack("Target1");
-    ct1.takeDamage(5);
-    ct1.beRepaired(3);
+    // Basic attack
+    abde.attack("Samad");
+    samad.takeDamage(3);
 
-    ct2.attack("Target2");
-    ct2.takeDamage(12);
-    ct2.beRepaired(4);
+    // Repair
+    samad.beRepaired(2);
 
+    // Attack until out of energy
+    for (int i = 0; i < 12; i++)
+        abde.attack("Samad");
+
+    // Try repairing with 0 energy
+    abde.beRepaired(5);
+
+    // Kill Samad
+    samad.takeDamage(100);
+
+    // Try attacking when dead
+    samad.attack("Abde");
+
+    // Try repairing when dead
+    samad.beRepaired(5);
+    abde.takeDamage(100);
     return 0;
 }
