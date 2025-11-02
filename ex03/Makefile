@@ -1,6 +1,6 @@
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -Wshadow -Wno-shadow -std=c++98
-NAME = FragTrap
+NAME = DiamondTrap
 SRCS = ClapTrap.cpp main.cpp ScavTrap.cpp FragTrap.cpp DiamondTrap.cpp
 HEADRS = ClapTrap.hpp ScavTrap.hpp FragTrap.hpp DiamondTrap.hpp
 OBGS = ${SRCS:.cpp=.o}
