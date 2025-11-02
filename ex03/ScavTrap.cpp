@@ -43,8 +43,6 @@ void ScavTrap::attack(const std::string &target)
     std::cout   << "ScavTrap " << name << " launches an attack on "
                 << target << " for " << attackDamage << " damage!"
                 << std::endl;
-
-
 }
 
 void ScavTrap::guardGate() {

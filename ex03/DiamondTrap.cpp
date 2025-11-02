@@ -5,9 +5,9 @@ DiamondTrap::DiamondTrap()
     std::cout << " default constructor dalled." << std::endl;
 }
 
-DiamondTrap::DiamondTrap(std::string _name) : ClapTrap(_name + "_clap_name")
+DiamondTrap::DiamondTrap(std::string _name)
 {
-    this->name = _name;
+    this->name = _name + "_clap_name";
     this->hitPoints = FragTrap::hitPoints;
     this->energyPoints = ScavTrap::energyPoints;
     this->attackDamage = FragTrap::attackDamage;
