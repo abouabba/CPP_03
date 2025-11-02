@@ -5,7 +5,7 @@ ScavTrap::ScavTrap()
     std::cout << " default constructor dalled." << std::endl;
 }
 
-ScavTrap::ScavTrap(std::string _name) : ClapTrap(_name)
+ScavTrap::ScavTrap(std::string name) : ClapTrap(name)
 {
     this->hitPoints = 100;
     this->energyPoints = 50;

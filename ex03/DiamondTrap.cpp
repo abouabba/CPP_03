@@ -5,7 +5,7 @@ DiamondTrap::DiamondTrap()
     std::cout << " default constructor dalled." << std::endl;
 }
 
-DiamondTrap::DiamondTrap(std::string name) : ClapTrap(name + "_clap_name"),  // IMPORTANT
+DiamondTrap::DiamondTrap(std::string name) : ClapTrap(name + "_clap_name"),
       ScavTrap(name),
       FragTrap(name),
       name(name)
