@@ -1,9 +1,13 @@
 #include "DiamondTrap.hpp"
 
-int main() {
+int main()
+{
     DiamondTrap d("Dia");
 
-    d.whoAmI();     // Diamond name + ClapTrap name
-    d.takeDamage(50);
+    d.whoAmI();
     d.attack("Enemy");
+    d.takeDamage(50);
+    d.beRepaired(20);
+
+    return 0;
 }

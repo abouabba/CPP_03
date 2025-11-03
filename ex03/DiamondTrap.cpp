@@ -6,14 +6,14 @@ DiamondTrap::DiamondTrap()
 }
 
 DiamondTrap::DiamondTrap(std::string name) : ClapTrap(name + "_clap_name"),
-      ScavTrap(name),
-      FragTrap(name),
-      name(name)
+        FragTrap(name),
+        ScavTrap(name),
+        name(name)
 {
     this->name = name;
-    this->hitPoints = FragTrap::hitPoints;
-    this->energyPoints = ScavTrap::energyPoints;
-    this->attackDamage = FragTrap::attackDamage;
+    this->hitPoints = 100;
+    this->energyPoints = 50;
+    this->attackDamage = 30;
     std::cout << "DiamondTrap " << name << " constructed." << std::endl;
 }
 
@@ -43,7 +43,7 @@ void DiamondTrap::whoAmI() {
 
 DiamondTrap::~DiamondTrap()
 {
-    std::cout << "DiamondTrap " << name << " destructed." << std::endl;
+    std::cout << "DiamondTrap " << this->name << " destructed." << std::endl;
 }
 
 void DiamondTrap::attack(const std::string& target)
